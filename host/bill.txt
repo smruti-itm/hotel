@@ -1,0 +1,14 @@
+
+        HOTEL MANAGEMENT SYSTEM
+        Contact: 8895874793
+        Check-in: 9-05-2003
+        Check-out: 12-05-2003
+        Room Type: double
+        Room No: 12
+        Meal: breakfast
+        No of Days: 3
+
+        Sub Total: Rs.303.00
+        Tax: Rs.30.30
+        Total: Rs.333.30
+    
